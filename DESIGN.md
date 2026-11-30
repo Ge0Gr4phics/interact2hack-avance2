@@ -168,5 +168,5 @@ Toda pantalla usa `colores.fondo`, margen lateral 16 y área segura arriba y aba
 ## 9. Decisiones pendientes
 
 - Etiqueta de pestaña en 11 (el brandboard usa 10): confirmar con el cliente.
-- Estados sin conexión y mapa interactivo: dependen de las respuestas del cliente (ver PRD, sección 9).
+- El acceso sin conexión sería deseable, pero no es requisito de la primera versión (PRD, P5). El mapa usa el plano numerado; el equipo define qué muestra cada punto y falta confirmar el apoyo a lectores de pantalla (PRD, P10 y P17).
 - Fuentes incrustadas en Expo: se cargarán con `expo-font` desde los .woff2 del cliente o Google Fonts.

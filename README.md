@@ -2,9 +2,10 @@
 
 Entrega del Avance 2 del proyecto final: el PRD y el sistema de diseño de la app móvil del hackatón Interact2Hack 2027. Todavía no hay código; el proyecto Expo se crea en el Avance 3, sobre estos documentos.
 
-## Quién lo hizo
+## Integrantes
 
-Soy Geo, estudiante de Diseño de Medios Interactivos en la USFQ. Trabajo sola en este proyecto.
+- Geovana Montenegro
+- Manuel Rosero
 
 ## Qué contiene el repositorio
 
